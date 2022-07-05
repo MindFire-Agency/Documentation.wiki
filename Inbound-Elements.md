@@ -4,7 +4,7 @@ Each type of Inbound Element can be found on the page with supporting documentat
 
 # Table of Contents:
 * [Purl Page](https://github.com/MindFire-Agency/Documentation/wiki/Inbound-Elements#purl-page)
-* Gurl Page
+* [Gurl Page](https://github.com/MindFire-Agency/Documentation/wiki/Inbound-Elements#gurl-page)
 * Microsite Workflow
 * Inbound Cloud Connect
 ***
