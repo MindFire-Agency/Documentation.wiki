@@ -8,6 +8,7 @@ Each type of Inbound Element can be found on the page with supporting documentat
 * [Microsite Workflow](https://github.com/MindFire-Agency/Documentation/wiki/Inbound-Elements#microsite-workflow)
 * [Inbound Cloud Connect](https://github.com/MindFire-Agency/Documentation/wiki/Inbound-Elements#inbound-cc)
 ***
+  * Inbound Cloud Connect How-To
 
 
 ## Purl Page
