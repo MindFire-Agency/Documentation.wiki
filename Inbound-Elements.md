@@ -2,8 +2,14 @@ Welcome to the Inbound Elements Documentation Page!
 
 Each type of Inbound Element can be found on the page with supporting documentation, QC processes and examples where appropriate.
 
-# Purl Page
-## QC Process:
+# Table of Contents:
+Purl Page
+Gurl Page
+Microsite Workflow
+Inbound Cloud Connect
+
+## # Purl Page
+### ## QC Process:
 * Test all Landing Pages for responsiveness, and device/browser compatibility
 * Test forms for client-side validation and submission
 * Hidden Fields
