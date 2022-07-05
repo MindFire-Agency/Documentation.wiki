@@ -8,8 +8,8 @@ Gurl Page
 Microsite Workflow
 Inbound Cloud Connect
 
-## # Purl Page
-### ## QC Process:
+## Purl Page
+### QC Process:
 * Test all Landing Pages for responsiveness, and device/browser compatibility
 * Test forms for client-side validation and submission
 * Hidden Fields
