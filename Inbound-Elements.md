@@ -14,6 +14,6 @@ Each type of Inbound Element can be found on the page with supporting documentat
 ### QC Process:
 * Test all Landing Pages for responsiveness, and device/browser compatibility
 * Test forms for client-side validation and submission
-* Hidden Fields
+* > Hidden Fields
 * Test pre-population
 * Review the goals and scores on-page events
