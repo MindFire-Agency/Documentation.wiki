@@ -31,6 +31,6 @@ Each type of Inbound Element can be found on the page with supporting documentat
 * Make sure the workflow matches clearly defined goals and expectations of the program/project
 * Make sure the correct pages are connected
 * Follow a standard naming convention (based off of IGNITE):
-* Wave Pages: W1LP1.html, W2LP1.html, W3LP1.html
-* Secondary Pages: W1LP2, W2LP2.html OR LP2.html
-* Thank you/Third Pages: W1LP3.html, W2LP3.html OR LP3.html
+  * **Wave Pages:** W1LP1.html, W2LP1.html, W3LP1.html
+  * **Secondary Pages:** W1LP2, W2LP2.html OR LP2.html
+  * **Thank you/Third Pages:** W1LP3.html, W2LP3.html OR LP3.html
