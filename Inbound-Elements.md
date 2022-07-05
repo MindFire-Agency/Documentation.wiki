@@ -93,7 +93,7 @@ Make sure these fields match EXACTLY with what they correspond to for consistenc
 2. Scroll to the right to find the “Outbound ID” and “Identifier” headers. Outbound ID will go in the appropriate spot in the Cloud Connect URI and the full Identifier will go in the appropriate spot in the Cloud Connect URI. (Ex: https://studio.afw.mdl.io/api/OutboundApp/AppCallback?serviceTypeId=2019&identifier=31541_10314_637689548551013789&accountId=31541&outboundId=55) This is your new URI for the Inbound CC when used in an outside component of the integration.
 ![image](https://user-images.githubusercontent.com/68037586/177376225-c3c90ae1-c636-4431-9d0d-5490b6642d9e.png)
 
-INSTRUCTIONS TO USE INBOUND CC IN A ZAPIER INTEGRATION
+**INSTRUCTIONS TO USE INBOUND CC IN A ZAPIER INTEGRATION**
 1. In order to use the Inbound CC in a Zapier integration, you must add a “Webhook” step in your Zapier workflow. Select “POST” in the Action Event drop down menu. Click “Continue.”
 ![image](https://user-images.githubusercontent.com/68037586/177376259-962cdce4-9846-4b98-9a3b-4d9d8265053a.png)
 
