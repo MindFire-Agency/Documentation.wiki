@@ -45,7 +45,7 @@ Each type of Inbound Element can be found on the page with supporting documentat
 * Check schedule
 * Monitor stats
 
-How-To (Out of date)
+### How-To (Out of date)
 1. Login to the Studio Reporting Dashboard: https://studio.dashboard.mdl.io/api/Report/GetReport
 2. Select any account you have admin priviledges for (it is recommended that you have an account that is just your name (ex. Audrey Wright) that you have admin priviledges for in order to assure that you can always build Inbound Cloud Connect JSON bodies).
 3. Click “admin”.
