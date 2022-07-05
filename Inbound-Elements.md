@@ -34,3 +34,13 @@ Each type of Inbound Element can be found on the page with supporting documentat
   * **Wave Pages:** W1LP1.html, W2LP1.html, W3LP1.html
   * **Secondary Pages:** W1LP2, W2LP2.html OR LP2.html
   * **Thank you/Third Pages:** W1LP3.html, W2LP3.html OR LP3.html
+
+## Inbound CC
+### QC Process:
+* Use the correct template URL with variables (get from documentation for Inbound CC)
+* Check that the JSCallbackHandler is formatted correctly based on the information you are gathering and sending to Studio (use a tool like Postman or Insomnia to test)
+* Check that the CallbackResponse is there and formatted correctly. Helpful for debugging. 
+* Check that the Inbound CC is published with any updates made to the configuration, and the corresponding integration updated with a new Identifier. 
+* Check against Inbound CC documentation (in Agency HQ Docs & Files) (Add link)
+* Check schedule
+* Monitor stats
