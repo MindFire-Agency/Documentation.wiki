@@ -1,5 +1,5 @@
 ## Table of Contents:
-* Email
+* [Email](https://github.com/MindFire-Agency/Documentation/wiki/Outbound-Elements#Email) 
 * Direct Mail
 * Direct Mail with Automated FTP Export (Daily/Weekly)
 * SMS
