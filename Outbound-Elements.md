@@ -25,8 +25,30 @@
 * Verify that files are sent and uploaded to the correct ftp folder
 
 
-### SMS:
+### SMS
 * Test the SMS with the seeds' mobile numbers
 * For opt-in SMS, make sure the mobile or phone field is a dedupe group
 
 
+### Cloud Connect (Push)
+* Confirm and apply headers and authentication (if any - if no authentication type, select “None”)
+* Select Method
+* Select your content type
+* Check that the Body is formatted correctly based on the data the recipient is expecting to receive (test with a tool like Postman or Insomnia)
+* Check schedule
+* Monitor stats
+
+
+### Raw Data Extract
+* Provide an email address to receive the zipped .csv file
+* Under “Settings”, select your date range and Data Fields you’d like to receive
+* Under “Criteria”, select the inbound or outbound elements you’d like to receive the data download for
+* Schedule the RDE
+
+
+### Data Processor
+* Review and test the FTP folder path/username/password
+* Review the mapping field. _Data processor is more sensitive in processing CSV files than the manual import process. Field columns must match fields in Studio (case sensitive). The CSV upload will fail if extra spaces or special characters are in headers. Most of the issues are because of the files' header or mapping._
+
+
+### PurlDP
