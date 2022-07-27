@@ -1,4 +1,15 @@
 ## Table of Contents:
+* Email
+* Direct Mail
+* Direct Mail with Automated FTP Export (Daily/Weekly)
+* SMS
+* Cloud Connect (Push)
+* Raw Data Extract
+* Data Processor
+* PurlDP
+
+
+***
 
 ### Email
 * Review the configuration fields
