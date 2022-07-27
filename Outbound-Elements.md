@@ -1,3 +1,5 @@
+## Table of Contents:
+
 ### Email
 * Review the configuration fields
 * Review the goals and scores on events
