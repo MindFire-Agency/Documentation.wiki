@@ -1,12 +1,12 @@
 ## Table of Contents:
 * [Email](https://github.com/MindFire-Agency/Documentation/wiki/Outbound-Elements#Email) 
-* Direct Mail
-* Direct Mail with Automated FTP Export (Daily/Weekly)
-* SMS
-* Cloud Connect (Push)
-* Raw Data Extract
-* Data Processor
-* PurlDP
+* [Direct Mail] (https://github.com/MindFire-Agency/Documentation/wiki/Outbound-Elements#Direct-Mail)
+* [Direct Mail with Automated FTP Export] (https://github.com/MindFire-Agency/Documentation/wiki/Outbound-Elements#Direct-Mail-with-Automated-FTP-Export)
+* [SMS] (https://github.com/MindFire-Agency/Documentation/wiki/Outbound-Elements#SMS)
+* [Cloud Connect] (Push)(https://github.com/MindFire-Agency/Documentation/wiki/Outbound-Elements#Cloud-Connect)
+* [Raw Data Extract] (https://github.com/MindFire-Agency/Documentation/wiki/Outbound-Elements#Raw-Data-Extract)
+* [Data Processor] (https://github.com/MindFire-Agency/Documentation/wiki/Outbound-Elements#Data-Processor)
+* [PurlDP] (https://github.com/MindFire-Agency/Documentation/wiki/Outbound-Elements#PurlDP)
 
 
 ***
