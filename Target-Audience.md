@@ -1,3 +1,6 @@
+## Tabel of Contents:
+* [Seed Records and Data Files](https://github.com/MindFire-Agency/Documentation/wiki/Target-Audience/Seed-Records-and-Data-Files)
+* [Import Files](https://github.com/MindFire-Agency/Documentation/wiki/Target-Audience/Import-Files)
 ### Seed Records and Data Files
 * Determine the file type (.csv is recommended when able to use)
 * Create sample file to send to the client for both seed records and the contact list based on decided headers between Agency team and the client
